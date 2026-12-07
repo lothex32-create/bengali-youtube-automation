@@ -1,0 +1,17 @@
+
+name: Bengali YouTube Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+  - cron: '0 14,16 * * *'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start automation
+        run: |
+          echo "Bengali YouTube Automation Started"
+          echo "Bangladesh timezone: Asia/Dhaka"
+          echo "Preparing two daily videos"
